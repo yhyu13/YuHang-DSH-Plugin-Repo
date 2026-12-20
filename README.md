@@ -7,6 +7,7 @@ Public home repo for yhyu13's DeepSeek Harness plugins. Each plugin lives in its
 | Plugin | Path | Repository |
 | --- | --- | --- |
 | dsh-path-links | `dsh-path-links/` | https://github.com/yhyu13/dsh-path-links |
+| dsh-session-minimap | `dsh-session-minimap/` | https://github.com/yhyu13/dsh-session-minimap |
 
 ## Clone
 

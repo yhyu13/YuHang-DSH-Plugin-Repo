@@ -1,3 +1,6 @@
 [submodule "dsh-path-links"]
 	path = dsh-path-links
 	url = https://github.com/yhyu13/dsh-path-links.git
+[submodule "dsh-session-minimap"]
+	path = dsh-session-minimap
+	url = https://github.com/yhyu13/dsh-session-minimap.git
