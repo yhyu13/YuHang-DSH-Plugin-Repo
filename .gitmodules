@@ -4,3 +4,6 @@
 [submodule "dsh-session-minimap"]
 	path = dsh-session-minimap
 	url = https://github.com/yhyu13/dsh-session-minimap.git
+[submodule "dsh-auto-restart"]
+	path = dsh-auto-restart
+	url = https://github.com/yhyu13/dsh-auto-restart.git
