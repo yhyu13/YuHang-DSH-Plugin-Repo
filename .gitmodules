@@ -7,3 +7,6 @@
 [submodule "dsh-auto-restart"]
 	path = dsh-auto-restart
 	url = https://github.com/yhyu13/dsh-auto-restart.git
+[submodule "dsh-composer-ai"]
+	path = dsh-composer-ai
+	url = https://github.com/yhyu13/dsh-composer-ai.git
