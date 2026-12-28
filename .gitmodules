@@ -10,3 +10,6 @@
 [submodule "dsh-composer-ai"]
 	path = dsh-composer-ai
 	url = https://github.com/yhyu13/dsh-composer-ai.git
+[submodule "dsh-human-deep-thinking"]
+	path = dsh-human-deep-thinking
+	url = https://github.com/yhyu13/dsh-human-deep-thinking.git
