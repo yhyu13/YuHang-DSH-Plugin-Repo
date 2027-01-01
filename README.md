@@ -1,4 +1,4 @@
-# YuHang DSH Plugin Repo
+﻿# YuHang DSH Plugin Repo
 
 Public home repo for yhyu13's DeepSeek Harness plugins. Each plugin lives in its own repository and is included here as a Git submodule.
 
@@ -10,6 +10,7 @@ Public home repo for yhyu13's DeepSeek Harness plugins. Each plugin lives in its
 | dsh-session-minimap | `dsh-session-minimap/` | https://github.com/yhyu13/dsh-session-minimap |
 | dsh-auto-restart | `dsh-auto-restart/` | https://github.com/yhyu13/dsh-auto-restart |
 | dsh-composer-ai | `dsh-composer-ai/` | https://github.com/yhyu13/dsh-composer-ai |
+| dsh-live-share | `dsh-live-share/` | https://github.com/yhyu13/dsh-live-share |
 
 ## Clone
 
