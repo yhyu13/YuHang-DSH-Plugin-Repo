@@ -13,3 +13,6 @@
 [submodule "dsh-human-deep-thinking"]
 	path = dsh-human-deep-thinking
 	url = https://github.com/yhyu13/dsh-human-deep-thinking.git
+[submodule "dsh-live-share"]
+	path = dsh-live-share
+	url = https://github.com/yhyu13/dsh-live-share.git
